@@ -1,0 +1,46 @@
+<section class="about-keith-section" id="about-k-snacks">
+  <div class="container">
+    <div class="about-keith-grid">
+      <div class="keith-profile">
+        {% if section.settings.image %}
+          <img src="{{ section.settings.image | image_url: width: 400 }}" alt="K-Snacks" class="keith-image">
+        {% endif %}
+        <div class="keith-bio">
+          <h2>{{ section.settings.title }}</h2>
+          <div class="keith-description">{{ section.settings.description }}</div>
+        </div>
+      </div>
+      <div class="credentials-grid">
+        {% for block in section.blocks %}
+          {% case block.type %}
+            {% when 'feature' %}
+              <div class="credential-item">
+                <i class="{{ block.settings.icon }}"></i>
+                <h3>{{ block.settings.title }}</h3>
+                <p>{{ block.settings.description }}</p>
+              </div>
+          {% endcase %}
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name":"About K-Snacks",
+  "settings":[
+    {"type":"text","id":"title","label":"Section Title","default":"About K-Snacks"},
+    {"type":"image_picker","id":"image","label":"Image"},
+    {"type":"richtext","id":"description","label":"Description","default":"K-Snacks brings your favorite Korean candies and snacks—we source directly from Korea for authenticity."}
+  ],
+  "blocks":[
+    {"type":"feature","name":"Feature","settings":[
+      {"type":"text","id":"icon","label":"Icon class","default":"fas fa-seedling"},
+      {"type":"text","id":"title","label":"Title"},
+      {"type":"text","id":"description","label":"Description"}
+    ]}
+  ],
+  "presets":[{"name":"About K-Snacks"}]
+}
+{% endschema %}

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>{{ page_title }}</title>
+    {{ content_for_header }}
+
+    <!-- K-Snacks branding -->
+    <link rel="stylesheet" href="{{ 'k-snacks-branding.css.liquid' | asset_url }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  </head>
+  <body>
+    {% section 'everyday-ai-nav' %}
+    <main role="main">{{ content_for_layout }}</main>
+    {% section 'everyday-ai-footer' %}
+    {{ content_for_footer }}
+  </body>
+</html>

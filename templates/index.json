@@ -1,0 +1,9 @@
+{
+  "sections":{
+    "k-snacks-hero":{"type":"k-snacks-hero","settings":{"title":"K-Snacks","subtitle":"Korean Snacks & Candy","description":"Authentic Korean snacks delivered worldwide.","show_cta":true,"cta_text":"Shop Now","cta_link":"/collections/all"}},
+    "about-k-snacks":{"type":"about-k-snacks","blocks":{"feature_1":{"type":"feature","settings":{"icon":"fas fa-star","title":"Authentic","description":"Directly sourced from Korea"}},"feature_2":{"type":"feature","settings":{"icon":"fas fa-shipping-fast","title":"Fast Shipping","description":"Local and international options"}},"feature_3":{"type":"feature","settings":{"icon":"fas fa-heart","title":"Curated","description":"Hand-picked snack selections"}}},"block_order":["feature_1","feature_2","feature_3"]},
+    "store-info":{"type":"store-info"},
+    "newsletter-signup":{"type":"newsletter-signup"}
+  },
+  "order":["k-snacks-hero","about-k-snacks","store-info","newsletter-signup"]
+}

@@ -1,0 +1,36 @@
+/* ============================================
+   K-SNACKS - SHOPIFY THEME BRANDING
+   Fun, colorful, and appetizing
+   ============================================ */
+
+:root {
+  --primary: {{ settings.brand_primary | default: '#b71c1c' }}; /* Deep Red (popular in Asian branding) */
+  --accent: {{ settings.brand_accent | default: '#ffd54f' }};  /* Warm Gold */
+  --background: {{ settings.brand_background | default: '#fffaf6' }}; /* Soft cream canvas */
+  --surface: {{ settings.brand_surface | default: '#fff3e0' }}; /* Section */
+
+  --font-heading: 'Noto Sans', 'Noto Sans KR', 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Noto Sans', 'Noto Sans KR', 'Helvetica Neue', Arial, sans-serif;
+}
+
+html,body{height:100%;margin:0;background:var(--background);color:#222;font-family:var(--font-body)}
+.container{max-width:1200px;margin:0 auto;padding:0 1rem}
+
+.btn-primary{background:var(--primary);color:#fff;border:none;padding:10px 20px;border-radius:8px;font-weight:700;display:inline-block;text-decoration:none}
+.btn-primary:hover{filter:brightness(0.9)}
+
+.everyday-ai-hero{padding:3.5rem 0;background:var(--surface)}
+.hero-title{font-size:2.25rem;margin:0 0 .5rem}
+
+.about-keith-section{padding:2.5rem 0}
+
+.everyday-ai-nav{background:transparent;padding:1rem 0}
+.nav-container{display:flex;align-items:center;justify-content:space-between}
+.nav-menu{list-style:none;display:flex;gap:1rem;margin:0;padding:0}
+
+.everyday-ai-footer{background:var(--primary);color:white;padding:2rem 0}
+
+@media (max-width:768px){
+  .hero-container{padding:1.25rem 1rem;text-align:center}
+  .nav-menu{display:none}
+}

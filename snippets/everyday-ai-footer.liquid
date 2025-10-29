@@ -1,0 +1,17 @@
+<footer class="everyday-ai-footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <h3>{{ settings.site_title | default: 'K-Snacks' }}</h3>
+      <p>{{ settings.site_tagline }}</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="{{ routes.root_url }}">Home</a></li>
+        <li><a href="#about-k-snacks">About</a></li>
+        <li><a href="#store-info">Shipping</a></li>
+        <li><a href="{{ routes.collections_url }}">Shop</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>

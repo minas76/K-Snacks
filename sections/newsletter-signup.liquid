@@ -1,0 +1,18 @@
+<section class="newsletter-signup" id="newsletter-signup">
+  <div class="container">
+    <h2>Join K-Snacks Newsletter</h2>
+    <form method="post" action="/contact#contact_form" accept-charset="UTF-8">
+      <input type="hidden" name="form_type" value="customer">
+      <input type="email" name="contact[email]" placeholder="Your email" required>
+      <button class="btn-primary" type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name":"Newsletter Signup",
+  "settings":[],
+  "presets":[{"name":"Newsletter Signup"}]
+}
+{% endschema %}
